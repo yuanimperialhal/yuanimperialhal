@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+  <style>* { font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; }</style>
+  <g>
+    <rect x="1" y="1" rx="5" ry="5" width="338" height="198" stroke="#eceff4" stroke-width="1" fill="#2e3440"/>
+    <text x="28" y="38" style="font-size: 22px; fill: #eceff4;">Top Languages by Commit</text>
+    <g transform="translate(0, 44)">
+      <g transform="translate(32, 0)">
+        <rect y="14.0" width="13" height="13" fill="#3572A5" stroke="#2e3440" stroke-width="1"/>
+        <rect y="35.5" width="13" height="13" fill="#00ADD8" stroke="#2e3440" stroke-width="1"/>
+        <rect y="57.0" width="13" height="13" fill="#f1e05a" stroke="#2e3440" stroke-width="1"/>
+        <rect y="78.5" width="13" height="13" fill="#41b883" stroke="#2e3440" stroke-width="1"/>
+        <rect y="100.0" width="13" height="13" fill="#f34b7d" stroke="#2e3440" stroke-width="1"/>
+        <rect y="121.5" width="13" height="13" fill="#3178c6" stroke="#2e3440" stroke-width="1"/>
+        <text x="20" y="25.5" style="fill: #e5e9f0; font-size: 13.5px;">Python</text>
+        <text x="20" y="47.0" style="fill: #e5e9f0; font-size: 13.5px;">Go</text>
+        <text x="20" y="68.5" style="fill: #e5e9f0; font-size: 13.5px;">JavaScript</text>
+        <text x="20" y="90.0" style="fill: #e5e9f0; font-size: 13.5px;">Vue</text>
+        <text x="20" y="111.5" style="fill: #e5e9f0; font-size: 13.5px;">C++</text>
+        <text x="20" y="133.0" style="fill: #e5e9f0; font-size: 13.5px;">TypeScript</text>
+      </g>
+      <g transform="translate(232, 74)">
+        <path d="M0.00,-57.00A57,57,0,1,1,-50.13,27.12L-29.03,15.70A33,33,0,1,0,0.00,-33.00Z" fill="#3572A5" stroke="#2e3440" stroke-width="2"/>
+        <path d="M-50.13,27.12A57,57,0,0,1,-55.41,-13.35L-32.08,-7.73A33,33,0,0,0,-29.03,15.70Z" fill="#00ADD8" stroke="#2e3440" stroke-width="2"/>
+        <path d="M-55.41,-13.35A57,57,0,0,1,-42.10,-38.42L-24.37,-22.25A33,33,0,0,0,-32.08,-7.73Z" fill="#f1e05a" stroke="#2e3440" stroke-width="2"/>
+        <path d="M-42.10,-38.42A57,57,0,0,1,-25.17,-51.14L-14.57,-29.61A33,33,0,0,0,-24.37,-22.25Z" fill="#41b883" stroke="#2e3440" stroke-width="2"/>
+        <path d="M-25.17,-51.14A57,57,0,0,1,-12.40,-55.63L-7.18,-32.21A33,33,0,0,0,-14.57,-29.61Z" fill="#f34b7d" stroke="#2e3440" stroke-width="2"/>
+        <path d="M-12.40,-55.63A57,57,0,0,1,0.00,-57.00L0.00,-33.00A33,33,0,0,0,-7.18,-32.21Z" fill="#3178c6" stroke="#2e3440" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
